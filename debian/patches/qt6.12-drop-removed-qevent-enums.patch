@@ -1,0 +1,20 @@
+Description: Drop QEvent enums removed in Qt 6.12
+Qt 6.12 removed QEvent::EnterEditFocus and QEvent::LeaveEditFocus.
+Remove them from the Python binding so the QtCore module compiles.
+Forwarded: not-needed
+Author: lichenggang <lichenggang@uniontech.com>
+Last-Update: 2026-12-15
+---
+diff --git a/sip/QtCore/qcoreevent.sip b/sip/QtCore/qcoreevent.sip
+index c567b4d..02f958b 100644
+--- a/sip/QtCore/qcoreevent.sip
++++ b/sip/QtCore/qcoreevent.sip
+@@ -200,8 +200,6 @@ public:
+         PlatformSurface,
+         TabletTrackingChange,
+         GraphicsSceneLeave,
+-        EnterEditFocus,
+-        LeaveEditFocus,
+ %If (Qt_6_6_0 -)
+         DevicePixelRatioChange,
+ %End
