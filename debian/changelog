@@ -1,3 +1,9 @@
+pyqt6 (6.9.0-1deepin2) unstable; urgency=medium
+
+  * Fix Qt 6.12 build by dropping removed QEvent enums
+
+ -- lichenggang <lichenggang@uniontech.com>  Tue, 15 Dec 2026 20:41:56 +0800
+
 pyqt6 (6.9.0-1deepin1) unstable; urgency=medium
 
   * Bump version to 6.9.0-1deepin1
