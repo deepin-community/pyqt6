@@ -1,3 +1,9 @@
+pyqt6 (6.9.0-1deepin1) unstable; urgency=medium
+
+  * Bump version to 6.9.0-1deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:31:17 +0800
+
 pyqt6 (6.9.0-1) unstable; urgency=medium
 
   * New upstream release.
